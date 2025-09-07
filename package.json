@@ -1,0 +1,19 @@
+{
+  "name": "incois-ocean-hazard-platform",
+  "version": "1.0.0",
+  "description": "INCOIS Ocean Hazard Reporting and Social Media Analytics Platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "ai-service": "cd ai-service && python -m uvicorn main:app --reload --port 8001",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../ai-service && pip install -r requirements.txt"
+  },
+  "keywords": ["ocean", "hazard", "reporting", "analytics", "social-media"],
+  "author": "INCOIS Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
